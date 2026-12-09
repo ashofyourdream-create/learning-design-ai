@@ -1,0 +1,36 @@
+name: Import original skill folders
+
+on:
+  push:
+    branches:
+      - learning-design-ai-library
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: "!contains(github.event.head_commit.message, 'Import 100 original skill folders')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out library branch
+        uses: actions/checkout@v4
+        with:
+          ref: learning-design-ai-library
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Import the 100 original skill folders
+        run: python scripts/import_originals.py
+
+      - name: Commit imported originals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add originals licenses manifest/source-map.json
+          git diff --cached --quiet || git commit -m "Import 100 original skill folders"
+          git push origin learning-design-ai-library
