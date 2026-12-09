@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/explicit-instruction/think-aloud-script-generator
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/explicit-instruction/think-aloud-script-generator
+Files copied without editing.

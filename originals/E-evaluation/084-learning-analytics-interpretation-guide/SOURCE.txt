@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/ai-learning-science/learning-analytics-interpretation-guide
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/learning-analytics-interpretation-guide
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: deanpeters/Product-Manager-Skills
+Original path: skills/discovery-interview-prep
+Source URL: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/literature-review
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/literature-review
+Files copied without editing.

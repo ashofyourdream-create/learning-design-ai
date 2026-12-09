@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/student-learning/srl-session-wrapper
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/srl-session-wrapper
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/self-regulated-learning/error-analysis-protocol
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/self-regulated-learning/error-analysis-protocol
+Files copied without editing.

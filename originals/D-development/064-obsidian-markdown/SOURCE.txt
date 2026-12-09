@@ -1,0 +1,4 @@
+Original repository: obsidianmd/obsidian-skills
+Original path: plugins/obsidian/skills/obsidian-markdown
+Source URL: https://github.com/obsidianmd/obsidian-skills/tree/main/plugins/obsidian/skills/obsidian-markdown
+Files copied without editing.

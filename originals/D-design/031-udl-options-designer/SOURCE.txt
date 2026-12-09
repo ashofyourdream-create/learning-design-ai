@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/inclusive-design/udl-options-designer
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/inclusive-design/udl-options-designer
+Files copied without editing.

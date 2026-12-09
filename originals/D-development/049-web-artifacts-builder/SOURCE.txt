@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/web-artifacts-builder
+Source URL: https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder
+Files copied without editing.

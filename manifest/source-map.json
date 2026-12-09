@@ -1,0 +1,902 @@
+[
+  {
+    "number": 1,
+    "phase": "A-analysis",
+    "skill": "master-instructional-design",
+    "repository": "narosemena/master-instructional-design",
+    "folder": ".",
+    "source_url": "https://github.com/narosemena/master-instructional-design",
+    "local_path": "originals/A-analysis/001-master-instructional-design/"
+  },
+  {
+    "number": 2,
+    "phase": "A-analysis",
+    "skill": "cognitive-load-analyser",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/memory-learning-science/cognitive-load-analyser",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/memory-learning-science/cognitive-load-analyser",
+    "local_path": "originals/A-analysis/002-cognitive-load-analyser/"
+  },
+  {
+    "number": 3,
+    "phase": "A-analysis",
+    "skill": "competency-unpacker",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/competency-unpacker",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/competency-unpacker",
+    "local_path": "originals/A-analysis/003-competency-unpacker/"
+  },
+  {
+    "number": 4,
+    "phase": "A-analysis",
+    "skill": "kud-knowledge-type-mapper",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/kud-knowledge-type-mapper",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/kud-knowledge-type-mapper",
+    "local_path": "originals/A-analysis/004-kud-knowledge-type-mapper/"
+  },
+  {
+    "number": 5,
+    "phase": "A-analysis",
+    "skill": "curriculum-knowledge-architecture-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/curriculum-knowledge-architecture-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/curriculum-knowledge-architecture-designer",
+    "local_path": "originals/A-analysis/005-curriculum-knowledge-architecture-designer/"
+  },
+  {
+    "number": 6,
+    "phase": "A-analysis",
+    "skill": "gap-analysis-from-student-work",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/gap-analysis-from-student-work",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/gap-analysis-from-student-work",
+    "local_path": "originals/A-analysis/006-gap-analysis-from-student-work/"
+  },
+  {
+    "number": 7,
+    "phase": "A-analysis",
+    "skill": "coverage-audit",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-alignment/coverage-audit",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-alignment/coverage-audit",
+    "local_path": "originals/A-analysis/007-coverage-audit/"
+  },
+  {
+    "number": 8,
+    "phase": "A-analysis",
+    "skill": "curriculum-crosswalk",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-alignment/curriculum-crosswalk",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-alignment/curriculum-crosswalk",
+    "local_path": "originals/A-analysis/008-curriculum-crosswalk/"
+  },
+  {
+    "number": 9,
+    "phase": "A-analysis",
+    "skill": "text-complexity-analyser",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/literacy-critical-thinking/text-complexity-analyser",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/literacy-critical-thinking/text-complexity-analyser",
+    "local_path": "originals/A-analysis/009-text-complexity-analyser/"
+  },
+  {
+    "number": 10,
+    "phase": "A-analysis",
+    "skill": "udl-barrier-anticipator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/inclusive-design/udl-barrier-anticipator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/inclusive-design/udl-barrier-anticipator",
+    "local_path": "originals/A-analysis/010-udl-barrier-anticipator/"
+  },
+  {
+    "number": 11,
+    "phase": "A-analysis",
+    "skill": "motivation-diagnostic-task-redesign",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/wellbeing-motivation-agency/motivation-diagnostic-task-redesign",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/wellbeing-motivation-agency/motivation-diagnostic-task-redesign",
+    "local_path": "originals/A-analysis/011-motivation-diagnostic-task-redesign/"
+  },
+  {
+    "number": 12,
+    "phase": "A-analysis",
+    "skill": "pedagogical-content-knowledge-developer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/pedagogical-content-knowledge-developer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/pedagogical-content-knowledge-developer",
+    "local_path": "originals/A-analysis/012-pedagogical-content-knowledge-developer/"
+  },
+  {
+    "number": 13,
+    "phase": "A-analysis",
+    "skill": "error-analysis-protocol",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/self-regulated-learning/error-analysis-protocol",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/self-regulated-learning/error-analysis-protocol",
+    "local_path": "originals/A-analysis/013-error-analysis-protocol/"
+  },
+  {
+    "number": 14,
+    "phase": "A-analysis",
+    "skill": "discovery-interview-prep",
+    "repository": "deanpeters/Product-Manager-Skills",
+    "folder": "skills/discovery-interview-prep",
+    "source_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/discovery-interview-prep",
+    "local_path": "originals/A-analysis/014-discovery-interview-prep/"
+  },
+  {
+    "number": 15,
+    "phase": "A-analysis",
+    "skill": "customer-journey-mapping-workshop",
+    "repository": "deanpeters/Product-Manager-Skills",
+    "folder": "skills/customer-journey-mapping-workshop",
+    "source_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop",
+    "local_path": "originals/A-analysis/015-customer-journey-mapping-workshop/"
+  },
+  {
+    "number": 16,
+    "phase": "A-analysis",
+    "skill": "proto-persona",
+    "repository": "deanpeters/Product-Manager-Skills",
+    "folder": "skills/proto-persona",
+    "source_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/proto-persona",
+    "local_path": "originals/A-analysis/016-proto-persona/"
+  },
+  {
+    "number": 17,
+    "phase": "A-analysis",
+    "skill": "user-research-synthesizer",
+    "repository": "w95/awesome-claude-corporate-skills",
+    "folder": "09-product-management/user-research-synthesizer",
+    "source_url": "https://github.com/w95/awesome-claude-corporate-skills/tree/main/09-product-management/user-research-synthesizer",
+    "local_path": "originals/A-analysis/017-user-research-synthesizer/"
+  },
+  {
+    "number": 18,
+    "phase": "A-analysis",
+    "skill": "employee-engagement-survey",
+    "repository": "w95/awesome-claude-corporate-skills",
+    "folder": "03-human-resources/employee-engagement-survey",
+    "source_url": "https://github.com/w95/awesome-claude-corporate-skills/tree/main/03-human-resources/employee-engagement-survey",
+    "local_path": "originals/A-analysis/018-employee-engagement-survey/"
+  },
+  {
+    "number": 19,
+    "phase": "A-analysis",
+    "skill": "literature-review",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/literature-review",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/literature-review",
+    "local_path": "originals/A-analysis/019-literature-review/"
+  },
+  {
+    "number": 20,
+    "phase": "A-analysis",
+    "skill": "paper-lookup",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/paper-lookup",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/paper-lookup",
+    "local_path": "originals/A-analysis/020-paper-lookup/"
+  },
+  {
+    "number": 21,
+    "phase": "D-design",
+    "skill": "backwards-design-unit-planner",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/backwards-design-unit-planner",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/backwards-design-unit-planner",
+    "local_path": "originals/D-design/021-backwards-design-unit-planner/"
+  },
+  {
+    "number": 22,
+    "phase": "D-design",
+    "skill": "scope-and-sequence-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/scope-and-sequence-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/scope-and-sequence-designer",
+    "local_path": "originals/D-design/022-scope-and-sequence-designer/"
+  },
+  {
+    "number": 23,
+    "phase": "D-design",
+    "skill": "learning-target-authoring-guide",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/original-frameworks/learning-target-authoring-guide",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/learning-target-authoring-guide",
+    "local_path": "originals/D-design/023-learning-target-authoring-guide/"
+  },
+  {
+    "number": 24,
+    "phase": "D-design",
+    "skill": "kud-chart-author",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-alignment/kud-chart-author",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-alignment/kud-chart-author",
+    "local_path": "originals/D-design/024-kud-chart-author/"
+  },
+  {
+    "number": 25,
+    "phase": "D-design",
+    "skill": "assessment-design-orchestrator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/original-frameworks/assessment-design-orchestrator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/assessment-design-orchestrator",
+    "local_path": "originals/D-design/025-assessment-design-orchestrator/"
+  },
+  {
+    "number": 26,
+    "phase": "D-design",
+    "skill": "criterion-referenced-rubric-generator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/criterion-referenced-rubric-generator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/criterion-referenced-rubric-generator",
+    "local_path": "originals/D-design/026-criterion-referenced-rubric-generator/"
+  },
+  {
+    "number": 27,
+    "phase": "D-design",
+    "skill": "single-point-rubric-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/original-frameworks/single-point-rubric-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/single-point-rubric-designer",
+    "local_path": "originals/D-design/027-single-point-rubric-designer/"
+  },
+  {
+    "number": 28,
+    "phase": "D-design",
+    "skill": "assessment-validity-checker",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/assessment-validity-checker",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/assessment-validity-checker",
+    "local_path": "originals/D-design/028-assessment-validity-checker/"
+  },
+  {
+    "number": 29,
+    "phase": "D-design",
+    "skill": "formative-assessment-technique-selector",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/formative-assessment-technique-selector",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/formative-assessment-technique-selector",
+    "local_path": "originals/D-design/029-formative-assessment-technique-selector/"
+  },
+  {
+    "number": 30,
+    "phase": "D-design",
+    "skill": "project-brief-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/curriculum-assessment/project-brief-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/project-brief-designer",
+    "local_path": "originals/D-design/030-project-brief-designer/"
+  },
+  {
+    "number": 31,
+    "phase": "D-design",
+    "skill": "udl-options-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/inclusive-design/udl-options-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/inclusive-design/udl-options-designer",
+    "local_path": "originals/D-design/031-udl-options-designer/"
+  },
+  {
+    "number": 32,
+    "phase": "D-design",
+    "skill": "inclusive-design-orchestrator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/original-frameworks/inclusive-design-orchestrator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/inclusive-design-orchestrator",
+    "local_path": "originals/D-design/032-inclusive-design-orchestrator/"
+  },
+  {
+    "number": 33,
+    "phase": "D-design",
+    "skill": "spaced-practice-scheduler",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/memory-learning-science/spaced-practice-scheduler",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/memory-learning-science/spaced-practice-scheduler",
+    "local_path": "originals/D-design/033-spaced-practice-scheduler/"
+  },
+  {
+    "number": 34,
+    "phase": "D-design",
+    "skill": "professional-development-session-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/professional-development-session-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/professional-development-session-designer",
+    "local_path": "originals/D-design/034-professional-development-session-designer/"
+  },
+  {
+    "number": 35,
+    "phase": "D-design",
+    "skill": "experiential-learning-cycle-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/environmental-experiential-learning/experiential-learning-cycle-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/environmental-experiential-learning/experiential-learning-cycle-designer",
+    "local_path": "originals/D-design/035-experiential-learning-cycle-designer/"
+  },
+  {
+    "number": 36,
+    "phase": "D-design",
+    "skill": "discussion-protocol-selector",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/questioning-discussion/discussion-protocol-selector",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/questioning-discussion/discussion-protocol-selector",
+    "local_path": "originals/D-design/036-discussion-protocol-selector/"
+  },
+  {
+    "number": 37,
+    "phase": "D-design",
+    "skill": "brainstorming",
+    "repository": "obra/superpowers",
+    "folder": "skills/brainstorming",
+    "source_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+    "local_path": "originals/D-design/037-brainstorming/"
+  },
+  {
+    "number": 38,
+    "phase": "D-design",
+    "skill": "storyboard",
+    "repository": "deanpeters/Product-Manager-Skills",
+    "folder": "skills/storyboard",
+    "source_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/storyboard",
+    "local_path": "originals/D-design/038-storyboard/"
+  },
+  {
+    "number": 39,
+    "phase": "D-design",
+    "skill": "onboarding-planner",
+    "repository": "w95/awesome-claude-corporate-skills",
+    "folder": "03-human-resources/onboarding-planner",
+    "source_url": "https://github.com/w95/awesome-claude-corporate-skills/tree/main/03-human-resources/onboarding-planner",
+    "local_path": "originals/D-design/039-onboarding-planner/"
+  },
+  {
+    "number": 40,
+    "phase": "D-design",
+    "skill": "experimental-design",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/experimental-design",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/experimental-design",
+    "local_path": "originals/D-design/040-experimental-design/"
+  },
+  {
+    "number": 41,
+    "phase": "D-development",
+    "skill": "docx",
+    "repository": "anthropics/skills",
+    "folder": "skills/docx",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+    "local_path": "originals/D-development/041-docx/"
+  },
+  {
+    "number": 42,
+    "phase": "D-development",
+    "skill": "pptx",
+    "repository": "anthropics/skills",
+    "folder": "skills/pptx",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+    "local_path": "originals/D-development/042-pptx/"
+  },
+  {
+    "number": 43,
+    "phase": "D-development",
+    "skill": "xlsx",
+    "repository": "anthropics/skills",
+    "folder": "skills/xlsx",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+    "local_path": "originals/D-development/043-xlsx/"
+  },
+  {
+    "number": 44,
+    "phase": "D-development",
+    "skill": "pdf",
+    "repository": "anthropics/skills",
+    "folder": "skills/pdf",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+    "local_path": "originals/D-development/044-pdf/"
+  },
+  {
+    "number": 45,
+    "phase": "D-development",
+    "skill": "doc-coauthoring",
+    "repository": "anthropics/skills",
+    "folder": "skills/doc-coauthoring",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+    "local_path": "originals/D-development/045-doc-coauthoring/"
+  },
+  {
+    "number": 46,
+    "phase": "D-development",
+    "skill": "canvas-design",
+    "repository": "anthropics/skills",
+    "folder": "skills/canvas-design",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+    "local_path": "originals/D-development/046-canvas-design/"
+  },
+  {
+    "number": 47,
+    "phase": "D-development",
+    "skill": "theme-factory",
+    "repository": "anthropics/skills",
+    "folder": "skills/theme-factory",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+    "local_path": "originals/D-development/047-theme-factory/"
+  },
+  {
+    "number": 48,
+    "phase": "D-development",
+    "skill": "brand-guidelines",
+    "repository": "anthropics/skills",
+    "folder": "skills/brand-guidelines",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
+    "local_path": "originals/D-development/048-brand-guidelines/"
+  },
+  {
+    "number": 49,
+    "phase": "D-development",
+    "skill": "web-artifacts-builder",
+    "repository": "anthropics/skills",
+    "folder": "skills/web-artifacts-builder",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+    "local_path": "originals/D-development/049-web-artifacts-builder/"
+  },
+  {
+    "number": 50,
+    "phase": "D-development",
+    "skill": "skill-creator",
+    "repository": "anthropics/skills",
+    "folder": "skills/skill-creator",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "local_path": "originals/D-development/050-skill-creator/"
+  },
+  {
+    "number": 51,
+    "phase": "D-development",
+    "skill": "retrieval-practice-generator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/memory-learning-science/retrieval-practice-generator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/memory-learning-science/retrieval-practice-generator",
+    "local_path": "originals/D-development/051-retrieval-practice-generator/"
+  },
+  {
+    "number": 52,
+    "phase": "D-development",
+    "skill": "worked-example-fading-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/memory-learning-science/worked-example-fading-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/memory-learning-science/worked-example-fading-designer",
+    "local_path": "originals/D-development/052-worked-example-fading-designer/"
+  },
+  {
+    "number": 53,
+    "phase": "D-development",
+    "skill": "digital-worked-example-sequence",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/ai-learning-science/digital-worked-example-sequence",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/digital-worked-example-sequence",
+    "local_path": "originals/D-development/053-digital-worked-example-sequence/"
+  },
+  {
+    "number": 54,
+    "phase": "D-development",
+    "skill": "dual-coding-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/memory-learning-science/dual-coding-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/memory-learning-science/dual-coding-designer",
+    "local_path": "originals/D-development/054-dual-coding-designer/"
+  },
+  {
+    "number": 55,
+    "phase": "D-development",
+    "skill": "think-aloud-script-generator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/explicit-instruction/think-aloud-script-generator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/explicit-instruction/think-aloud-script-generator",
+    "local_path": "originals/D-development/055-think-aloud-script-generator/"
+  },
+  {
+    "number": 56,
+    "phase": "D-development",
+    "skill": "explicit-instruction-sequence-builder",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/explicit-instruction/explicit-instruction-sequence-builder",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/explicit-instruction/explicit-instruction-sequence-builder",
+    "local_path": "originals/D-development/056-explicit-instruction-sequence-builder/"
+  },
+  {
+    "number": 57,
+    "phase": "D-development",
+    "skill": "intelligent-tutoring-dialogue-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/ai-learning-science/intelligent-tutoring-dialogue-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/intelligent-tutoring-dialogue-designer",
+    "local_path": "originals/D-development/057-intelligent-tutoring-dialogue-designer/"
+  },
+  {
+    "number": 58,
+    "phase": "D-development",
+    "skill": "scientific-slides",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/scientific-slides",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-slides",
+    "local_path": "originals/D-development/058-scientific-slides/"
+  },
+  {
+    "number": 59,
+    "phase": "D-development",
+    "skill": "infographics",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/infographics",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/infographics",
+    "local_path": "originals/D-development/059-infographics/"
+  },
+  {
+    "number": 60,
+    "phase": "D-development",
+    "skill": "markdown-mermaid-writing",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/markdown-mermaid-writing",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/markdown-mermaid-writing",
+    "local_path": "originals/D-development/060-markdown-mermaid-writing/"
+  },
+  {
+    "number": 61,
+    "phase": "D-development",
+    "skill": "markitdown",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/markitdown",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/markitdown",
+    "local_path": "originals/D-development/061-markitdown/"
+  },
+  {
+    "number": 62,
+    "phase": "D-development",
+    "skill": "academic-writing",
+    "repository": "David-Saeteros/claude-skills",
+    "folder": "skills/academic-writing",
+    "source_url": "https://github.com/David-Saeteros/claude-skills/tree/main/skills/academic-writing",
+    "local_path": "originals/D-development/062-academic-writing/"
+  },
+  {
+    "number": 63,
+    "phase": "D-development",
+    "skill": "citation-management",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/citation-management",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/citation-management",
+    "local_path": "originals/D-development/063-citation-management/"
+  },
+  {
+    "number": 64,
+    "phase": "D-development",
+    "skill": "obsidian-markdown",
+    "repository": "obsidianmd/obsidian-skills",
+    "folder": "skills/obsidian-markdown",
+    "source_url": "https://github.com/obsidianmd/obsidian-skills/tree/main/skills/obsidian-markdown",
+    "local_path": "originals/D-development/064-obsidian-markdown/"
+  },
+  {
+    "number": 65,
+    "phase": "I-implementation",
+    "skill": "workshop-facilitation",
+    "repository": "deanpeters/Product-Manager-Skills",
+    "folder": "skills/workshop-facilitation",
+    "source_url": "https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/workshop-facilitation",
+    "local_path": "originals/I-implementation/065-workshop-facilitation/"
+  },
+  {
+    "number": 66,
+    "phase": "I-implementation",
+    "skill": "instructional-coaching-conversation-guide",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/instructional-coaching-conversation-guide",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/instructional-coaching-conversation-guide",
+    "local_path": "originals/I-implementation/066-instructional-coaching-conversation-guide/"
+  },
+  {
+    "number": 67,
+    "phase": "I-implementation",
+    "skill": "lesson-observation-protocol-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/lesson-observation-protocol-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/lesson-observation-protocol-designer",
+    "local_path": "originals/I-implementation/067-lesson-observation-protocol-designer/"
+  },
+  {
+    "number": 68,
+    "phase": "I-implementation",
+    "skill": "lesson-study-cycle-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/lesson-study-cycle-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/lesson-study-cycle-designer",
+    "local_path": "originals/I-implementation/068-lesson-study-cycle-designer/"
+  },
+  {
+    "number": 69,
+    "phase": "I-implementation",
+    "skill": "dialogic-teaching-move-generator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/questioning-discussion/dialogic-teaching-move-generator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/questioning-discussion/dialogic-teaching-move-generator",
+    "local_path": "originals/I-implementation/069-dialogic-teaching-move-generator/"
+  },
+  {
+    "number": 70,
+    "phase": "I-implementation",
+    "skill": "checking-for-understanding-protocol-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/explicit-instruction/checking-for-understanding-protocol-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/explicit-instruction/checking-for-understanding-protocol-designer",
+    "local_path": "originals/I-implementation/070-checking-for-understanding-protocol-designer/"
+  },
+  {
+    "number": 71,
+    "phase": "I-implementation",
+    "skill": "progressive-hint-ladder",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/progressive-hint-ladder",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/progressive-hint-ladder",
+    "local_path": "originals/I-implementation/071-progressive-hint-ladder/"
+  },
+  {
+    "number": 72,
+    "phase": "I-implementation",
+    "skill": "retrieve-first-gate",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/retrieve-first-gate",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/retrieve-first-gate",
+    "local_path": "originals/I-implementation/072-retrieve-first-gate/"
+  },
+  {
+    "number": 73,
+    "phase": "I-implementation",
+    "skill": "teach-back-evaluator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/teach-back-evaluator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/teach-back-evaluator",
+    "local_path": "originals/I-implementation/073-teach-back-evaluator/"
+  },
+  {
+    "number": 74,
+    "phase": "I-implementation",
+    "skill": "productive-failure-protocol",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/productive-failure-protocol",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/productive-failure-protocol",
+    "local_path": "originals/I-implementation/074-productive-failure-protocol/"
+  },
+  {
+    "number": 75,
+    "phase": "I-implementation",
+    "skill": "fading-manager",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/fading-manager",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/fading-manager",
+    "local_path": "originals/I-implementation/075-fading-manager/"
+  },
+  {
+    "number": 76,
+    "phase": "I-implementation",
+    "skill": "srl-session-wrapper",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/srl-session-wrapper",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/srl-session-wrapper",
+    "local_path": "originals/I-implementation/076-srl-session-wrapper/"
+  },
+  {
+    "number": 77,
+    "phase": "I-implementation",
+    "skill": "metacognitive-prompt-library",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/self-regulated-learning/metacognitive-prompt-library",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/self-regulated-learning/metacognitive-prompt-library",
+    "local_path": "originals/I-implementation/077-metacognitive-prompt-library/"
+  },
+  {
+    "number": 78,
+    "phase": "I-implementation",
+    "skill": "study-strategy-selector",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/self-regulated-learning/study-strategy-selector",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/self-regulated-learning/study-strategy-selector",
+    "local_path": "originals/I-implementation/078-study-strategy-selector/"
+  },
+  {
+    "number": 79,
+    "phase": "I-implementation",
+    "skill": "ai-learning-boundary-mapper",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/ai-literacy/ai-learning-boundary-mapper",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-literacy/ai-learning-boundary-mapper",
+    "local_path": "originals/I-implementation/079-ai-learning-boundary-mapper/"
+  },
+  {
+    "number": 80,
+    "phase": "I-implementation",
+    "skill": "metacognitive-monitoring-ai-contexts",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/ai-learning-science/metacognitive-monitoring-ai-contexts",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/metacognitive-monitoring-ai-contexts",
+    "local_path": "originals/I-implementation/080-metacognitive-monitoring-ai-contexts/"
+  },
+  {
+    "number": 81,
+    "phase": "I-implementation",
+    "skill": "technological-pedagogical-content-knowledge-developer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/technological-pedagogical-content-knowledge-developer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/technological-pedagogical-content-knowledge-developer",
+    "local_path": "originals/I-implementation/081-technological-pedagogical-content-knowledge-developer/"
+  },
+  {
+    "number": 82,
+    "phase": "I-implementation",
+    "skill": "change-management",
+    "repository": "w95/awesome-claude-corporate-skills",
+    "folder": "01-executive-leadership/change-management",
+    "source_url": "https://github.com/w95/awesome-claude-corporate-skills/tree/main/01-executive-leadership/change-management",
+    "local_path": "originals/I-implementation/082-change-management/"
+  },
+  {
+    "number": 83,
+    "phase": "I-implementation",
+    "skill": "internal-comms",
+    "repository": "anthropics/skills",
+    "folder": "skills/internal-comms",
+    "source_url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+    "local_path": "originals/I-implementation/083-internal-comms/"
+  },
+  {
+    "number": 84,
+    "phase": "E-evaluation",
+    "skill": "learning-analytics-interpretation-guide",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/ai-learning-science/learning-analytics-interpretation-guide",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/learning-analytics-interpretation-guide",
+    "local_path": "originals/E-evaluation/084-learning-analytics-interpretation-guide/"
+  },
+  {
+    "number": 85,
+    "phase": "E-evaluation",
+    "skill": "feedback-quality-analyser",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/memory-learning-science/feedback-quality-analyser",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/memory-learning-science/feedback-quality-analyser",
+    "local_path": "originals/E-evaluation/085-feedback-quality-analyser/"
+  },
+  {
+    "number": 86,
+    "phase": "E-evaluation",
+    "skill": "ai-feedback-design-principles",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/ai-learning-science/ai-feedback-design-principles",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/ai-feedback-design-principles",
+    "local_path": "originals/E-evaluation/086-ai-feedback-design-principles/"
+  },
+  {
+    "number": 87,
+    "phase": "E-evaluation",
+    "skill": "udl-lesson-auditor",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/inclusive-design/udl-lesson-auditor",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/inclusive-design/udl-lesson-auditor",
+    "local_path": "originals/E-evaluation/087-udl-lesson-auditor/"
+  },
+  {
+    "number": 88,
+    "phase": "E-evaluation",
+    "skill": "confidence-calibration-check",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/confidence-calibration-check",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/confidence-calibration-check",
+    "local_path": "originals/E-evaluation/088-confidence-calibration-check/"
+  },
+  {
+    "number": 89,
+    "phase": "E-evaluation",
+    "skill": "unassisted-evidence-checkpoint",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/unassisted-evidence-checkpoint",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/unassisted-evidence-checkpoint",
+    "local_path": "originals/E-evaluation/089-unassisted-evidence-checkpoint/"
+  },
+  {
+    "number": 90,
+    "phase": "E-evaluation",
+    "skill": "transfer-bridge",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/student-learning/transfer-bridge",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/transfer-bridge",
+    "local_path": "originals/E-evaluation/090-transfer-bridge/"
+  },
+  {
+    "number": 91,
+    "phase": "E-evaluation",
+    "skill": "coherent-rubric-logic-builder",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/original-frameworks/coherent-rubric-logic-builder",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/coherent-rubric-logic-builder",
+    "local_path": "originals/E-evaluation/091-coherent-rubric-logic-builder/"
+  },
+  {
+    "number": 92,
+    "phase": "E-evaluation",
+    "skill": "panel-review",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/panel-review",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/panel-review",
+    "local_path": "originals/E-evaluation/092-panel-review/"
+  },
+  {
+    "number": 93,
+    "phase": "E-evaluation",
+    "skill": "reflective-practice-prompt-generator",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/reflective-practice-prompt-generator",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/reflective-practice-prompt-generator",
+    "local_path": "originals/E-evaluation/093-reflective-practice-prompt-generator/"
+  },
+  {
+    "number": 94,
+    "phase": "E-evaluation",
+    "skill": "teacher-inquiry-cycle-designer",
+    "repository": "GarethManning/education-agent-skills",
+    "folder": "skills/professional-learning/teacher-inquiry-cycle-designer",
+    "source_url": "https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/teacher-inquiry-cycle-designer",
+    "local_path": "originals/E-evaluation/094-teacher-inquiry-cycle-designer/"
+  },
+  {
+    "number": 95,
+    "phase": "E-evaluation",
+    "skill": "statistical-analysis",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/statistical-analysis",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statistical-analysis",
+    "local_path": "originals/E-evaluation/095-statistical-analysis/"
+  },
+  {
+    "number": 96,
+    "phase": "E-evaluation",
+    "skill": "statistical-power",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/statistical-power",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statistical-power",
+    "local_path": "originals/E-evaluation/096-statistical-power/"
+  },
+  {
+    "number": 97,
+    "phase": "E-evaluation",
+    "skill": "data-analysis-companion",
+    "repository": "David-Saeteros/claude-skills",
+    "folder": "skills/data-analysis-companion",
+    "source_url": "https://github.com/David-Saeteros/claude-skills/tree/main/skills/data-analysis-companion",
+    "local_path": "originals/E-evaluation/097-data-analysis-companion/"
+  },
+  {
+    "number": 98,
+    "phase": "E-evaluation",
+    "skill": "scientific-critical-thinking",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "folder": "skills/scientific-critical-thinking",
+    "source_url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-critical-thinking",
+    "local_path": "originals/E-evaluation/098-scientific-critical-thinking/"
+  },
+  {
+    "number": 99,
+    "phase": "E-evaluation",
+    "skill": "paper-companion",
+    "repository": "David-Saeteros/claude-skills",
+    "folder": "skills/paper-companion",
+    "source_url": "https://github.com/David-Saeteros/claude-skills/tree/main/skills/paper-companion",
+    "local_path": "originals/E-evaluation/099-paper-companion/"
+  },
+  {
+    "number": 100,
+    "phase": "E-evaluation",
+    "skill": "performance-review-assistant",
+    "repository": "w95/awesome-claude-corporate-skills",
+    "folder": "03-human-resources/performance-review-assistant",
+    "source_url": "https://github.com/w95/awesome-claude-corporate-skills/tree/main/03-human-resources/performance-review-assistant",
+    "local_path": "originals/E-evaluation/100-performance-review-assistant/"
+  }
+]

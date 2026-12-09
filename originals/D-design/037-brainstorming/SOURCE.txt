@@ -1,0 +1,4 @@
+Original repository: obra/superpowers
+Original path: skills/brainstorming
+Source URL: https://github.com/obra/superpowers/tree/main/skills/brainstorming
+Files copied without editing.

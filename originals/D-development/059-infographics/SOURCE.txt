@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/infographics
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/infographics
+Files copied without editing.

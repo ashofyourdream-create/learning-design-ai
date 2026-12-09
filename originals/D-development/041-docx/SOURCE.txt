@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/docx
+Source URL: https://github.com/anthropics/skills/tree/main/skills/docx
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/ai-learning-science/digital-worked-example-sequence
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/ai-learning-science/digital-worked-example-sequence
+Files copied without editing.

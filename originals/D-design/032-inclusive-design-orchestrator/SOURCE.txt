@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/original-frameworks/inclusive-design-orchestrator
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/inclusive-design-orchestrator
+Files copied without editing.

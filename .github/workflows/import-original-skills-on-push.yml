@@ -24,6 +24,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Restore compressed source manifest
+        run: |
+          python - <<'PY'
+          import base64, gzip
+          from pathlib import Path
+          encoded = Path('manifest/skills-100.json.gz.b64').read_text().strip()
+          Path('manifest/skills-100.json').write_bytes(gzip.decompress(base64.b64decode(encoded)))
+          PY
+
       - name: Import the 100 original skill folders
         run: python scripts/import_originals.py
 
@@ -31,6 +40,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add originals licenses manifest/source-map.json
+          git add originals licenses manifest/skills-100.json manifest/source-map.json
           git diff --cached --quiet || git commit -m "Import 100 original skill folders"
           git push origin learning-design-ai-library

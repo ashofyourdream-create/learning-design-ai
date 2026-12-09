@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/student-learning/retrieve-first-gate
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/retrieve-first-gate
+Files copied without editing.

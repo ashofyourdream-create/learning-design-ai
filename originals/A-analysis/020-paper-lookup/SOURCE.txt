@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/paper-lookup
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/paper-lookup
+Files copied without editing.

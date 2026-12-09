@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/original-frameworks/coherent-rubric-logic-builder
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/original-frameworks/coherent-rubric-logic-builder
+Files copied without editing.

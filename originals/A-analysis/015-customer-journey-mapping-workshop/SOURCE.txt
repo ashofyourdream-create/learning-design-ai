@@ -1,0 +1,4 @@
+Original repository: deanpeters/Product-Manager-Skills
+Original path: skills/customer-journey-mapping-workshop
+Source URL: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/customer-journey-mapping-workshop
+Files copied without editing.

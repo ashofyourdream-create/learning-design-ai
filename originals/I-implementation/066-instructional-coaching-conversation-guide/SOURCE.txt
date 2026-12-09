@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/professional-learning/instructional-coaching-conversation-guide
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/instructional-coaching-conversation-guide
+Files copied without editing.

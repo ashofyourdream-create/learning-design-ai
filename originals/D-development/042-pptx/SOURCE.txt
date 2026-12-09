@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/pptx
+Source URL: https://github.com/anthropics/skills/tree/main/skills/pptx
+Files copied without editing.

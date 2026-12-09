@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/markitdown
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/markitdown
+Files copied without editing.

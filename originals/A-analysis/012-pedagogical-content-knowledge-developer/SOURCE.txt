@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/professional-learning/pedagogical-content-knowledge-developer
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/pedagogical-content-knowledge-developer
+Files copied without editing.

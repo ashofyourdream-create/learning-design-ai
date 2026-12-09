@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/professional-learning/teacher-inquiry-cycle-designer
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/professional-learning/teacher-inquiry-cycle-designer
+Files copied without editing.

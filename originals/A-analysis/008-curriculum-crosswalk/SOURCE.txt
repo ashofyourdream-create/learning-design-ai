@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/curriculum-alignment/curriculum-crosswalk
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-alignment/curriculum-crosswalk
+Files copied without editing.

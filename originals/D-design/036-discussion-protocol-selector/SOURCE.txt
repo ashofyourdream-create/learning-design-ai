@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/questioning-discussion/discussion-protocol-selector
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/questioning-discussion/discussion-protocol-selector
+Files copied without editing.

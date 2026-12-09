@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/citation-management
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/citation-management
+Files copied without editing.
