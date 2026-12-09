@@ -24,6 +24,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Restore compressed source manifest
+        run: |
+          python - <<'PY'
+          import base64, gzip
+          from pathlib import Path
+          encoded = Path('manifest/skills-100.json.gz.b64').read_text().strip()
+          Path('manifest/skills-100.json').write_bytes(gzip.decompress(base64.b64decode(encoded)))
+          PY
+
       - name: Import the 100 original skill folders
         run: python scripts/import_originals.py
 
