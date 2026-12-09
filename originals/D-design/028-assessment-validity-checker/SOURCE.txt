@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/curriculum-assessment/assessment-validity-checker
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/assessment-validity-checker
+Files copied without editing.

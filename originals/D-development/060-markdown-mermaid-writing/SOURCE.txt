@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/markdown-mermaid-writing
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/markdown-mermaid-writing
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/brand-guidelines
+Source URL: https://github.com/anthropics/skills/tree/main/skills/brand-guidelines
+Files copied without editing.

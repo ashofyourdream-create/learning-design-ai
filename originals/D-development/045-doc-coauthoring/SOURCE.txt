@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/doc-coauthoring
+Source URL: https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring
+Files copied without editing.

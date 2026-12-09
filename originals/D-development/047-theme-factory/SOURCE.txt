@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/theme-factory
+Source URL: https://github.com/anthropics/skills/tree/main/skills/theme-factory
+Files copied without editing.

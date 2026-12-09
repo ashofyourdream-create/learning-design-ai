@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/curriculum-assessment/gap-analysis-from-student-work
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/curriculum-assessment/gap-analysis-from-student-work
+Files copied without editing.

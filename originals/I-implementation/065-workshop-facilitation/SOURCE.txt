@@ -1,0 +1,4 @@
+Original repository: deanpeters/Product-Manager-Skills
+Original path: skills/workshop-facilitation
+Source URL: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/workshop-facilitation
+Files copied without editing.

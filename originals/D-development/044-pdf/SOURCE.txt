@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/pdf
+Source URL: https://github.com/anthropics/skills/tree/main/skills/pdf
+Files copied without editing.

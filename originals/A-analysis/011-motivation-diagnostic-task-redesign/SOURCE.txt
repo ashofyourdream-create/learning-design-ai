@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/wellbeing-motivation-agency/motivation-diagnostic-task-redesign
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/wellbeing-motivation-agency/motivation-diagnostic-task-redesign
+Files copied without editing.

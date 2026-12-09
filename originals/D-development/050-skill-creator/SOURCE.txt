@@ -1,0 +1,4 @@
+Original repository: anthropics/skills
+Original path: skills/skill-creator
+Source URL: https://github.com/anthropics/skills/tree/main/skills/skill-creator
+Files copied without editing.

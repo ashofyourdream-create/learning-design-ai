@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/environmental-experiential-learning/experiential-learning-cycle-designer
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/environmental-experiential-learning/experiential-learning-cycle-designer
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: w95/awesome-claude-corporate-skills
+Original path: 03-human-resources/employee-engagement-survey
+Source URL: https://github.com/w95/awesome-claude-corporate-skills/tree/main/03-human-resources/employee-engagement-survey
+Files copied without editing.

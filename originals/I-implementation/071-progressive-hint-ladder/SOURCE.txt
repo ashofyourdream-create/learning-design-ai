@@ -1,0 +1,4 @@
+Original repository: GarethManning/education-agent-skills
+Original path: skills/student-learning/progressive-hint-ladder
+Source URL: https://github.com/GarethManning/education-agent-skills/tree/main/skills/student-learning/progressive-hint-ladder
+Files copied without editing.

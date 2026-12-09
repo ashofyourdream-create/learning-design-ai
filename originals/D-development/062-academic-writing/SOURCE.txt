@@ -1,0 +1,4 @@
+Original repository: David-Saeteros/claude-skills
+Original path: skills/academic-writing
+Source URL: https://github.com/David-Saeteros/claude-skills/tree/main/skills/academic-writing
+Files copied without editing.

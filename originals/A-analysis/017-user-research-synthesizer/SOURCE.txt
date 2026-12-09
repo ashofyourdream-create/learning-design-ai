@@ -1,0 +1,4 @@
+Original repository: w95/awesome-claude-corporate-skills
+Original path: 09-product-management/user-research-synthesizer
+Source URL: https://github.com/w95/awesome-claude-corporate-skills/tree/main/09-product-management/user-research-synthesizer
+Files copied without editing.

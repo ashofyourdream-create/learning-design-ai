@@ -1,0 +1,4 @@
+Original repository: deanpeters/Product-Manager-Skills
+Original path: skills/proto-persona
+Source URL: https://github.com/deanpeters/Product-Manager-Skills/tree/main/skills/proto-persona
+Files copied without editing.

@@ -1,0 +1,4 @@
+Original repository: K-Dense-AI/scientific-agent-skills
+Original path: skills/scientific-slides
+Source URL: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-slides
+Files copied without editing.

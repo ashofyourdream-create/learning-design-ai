@@ -1,0 +1,4 @@
+Original repository: David-Saeteros/claude-skills
+Original path: skills/paper-companion
+Source URL: https://github.com/David-Saeteros/claude-skills/tree/main/skills/paper-companion
+Files copied without editing.
